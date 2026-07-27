@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Real-Time Analytics Dashboard Architecture — Arcel Ndala</title>
+    <meta name="description" content="Detailed case study of a real-time data visualization analytics platform built with Vue.js, D3.js, Python, and PostgreSQL.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Reusable Navbar Mount Point -->
+    <div id="navbar-mount"></div>
+
+    <!-- Case Study Header -->
+    <section class="project-header" style="padding: 140px 0 60px; background: rgba(15,23,42,0.4);">
+        <div class="container">
+            <a href="projects.html" class="btn btn-outline btn-sm" style="margin-bottom: 20px;"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <span style="font-size: 11px; font-weight: 700; color: #0ea5e9; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">Case Study 02</span>
+            <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 16px;">Real-Time Analytics Dashboard</h1>
+            <p class="project-subtitle" style="font-size: 1.1rem; color: var(--text-light); max-width: 800px; margin-bottom: 24px;">
+                High-throughput data visualization suite processing 1M+ daily telemetry events with reactive D3 graphs, custom query builders, and automated PDF reporting.
+            </p>
+            <div class="project-meta" style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; color: var(--text-light);">
+                <span class="meta-item"><i class="fas fa-calendar" style="color: #0ea5e9;"></i> Year: 2024</span>
+                <span class="meta-item"><i class="fas fa-layer-group" style="color: #3b82f6;"></i> Stack: Vue.js + D3.js + Python</span>
+                <span class="meta-item"><i class="fas fa-bolt" style="color: #22c55e;"></i> Latency: &lt;50ms Socket Updates</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Content -->
+    <section class="project-details" style="padding: 60px 0;">
+        <div class="container" style="display: grid; grid-template-columns: 2.2fr 1fr; gap: 40px;">
+            <div>
+                <div class="glass-card" style="padding: 12px; margin-bottom: 40px;">
+                    <img src="images/analystic.jpg" alt="Analytics Dashboard Interface" style="width: 100%; border-radius: 12px; object-fit: cover;">
+                </div>
+
+                <div class="glass-card" style="margin-bottom: 30px;">
+                    <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 12px; color: #0ea5e9;"><i class="fas fa-exclamation-triangle"></i> Problem &amp; Context</h2>
+                    <p style="font-size: 14px; color: var(--text-light); line-height: 1.7;">
+                        Enterprise clients required instant visibility into high-volume event streams without suffering DOM memory leaks or sluggish charting rerenders during high-frequency data ingest.
+                    </p>
+                </div>
+
+                <div class="glass-card" style="margin-bottom: 30px;">
+                    <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 12px; color: #3b82f6;"><i class="fas fa-sitemap"></i> Solution &amp; Architecture</h2>
+                    <p style="font-size: 14px; color: var(--text-light); line-height: 1.7;">
+                        Developed a reactive WebSockets streaming pipeline with Python FastAPI workers feeding quantized data buckets directly into D3.js SVG/Canvas rendering contexts.
+                    </p>
+                </div>
+
+                <div class="glass-card" style="margin-bottom: 30px;">
+                    <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 12px; color: #22c55e;"><i class="fas fa-chart-line"></i> Results &amp; Impact</h2>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; text-align: center;">
+                        <div style="background: rgba(255,255,255,0.04); padding: 16px; border-radius: 10px;">
+                            <h3 style="font-size: 1.6rem; color: #0ea5e9;">1M+</h3>
+                            <p style="font-size: 11px; color: var(--text-light);">Daily Events Processed</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.04); padding: 16px; border-radius: 10px;">
+                            <h3 style="font-size: 1.6rem; color: #22c55e;">60 FPS</h3>
+                            <p style="font-size: 11px; color: var(--text-light);">Smooth Chart Rerender</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.04); padding: 16px; border-radius: 10px;">
+                            <h3 style="font-size: 1.6rem; color: #3b82f6;">-40%</h3>
+                            <p style="font-size: 11px; color: var(--text-light);">Server Overhead</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="glass-card" style="margin-bottom: 24px;">
+                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;">Technologies Used</h3>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                        <span class="tech-badge">Vue.js</span>
+                        <span class="tech-badge">D3.js</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">WebSockets</span>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;">Project Links</h3>
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+                        <a href="https://github.com/arcel" target="_blank" rel="noopener" class="btn btn-primary" style="text-align: center;"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="projects.html" class="btn btn-outline" style="text-align: center;"><i class="fas fa-external-link-alt"></i> Live Demo Preview</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reusable Footer Mount Point -->
+    <div id="footer-mount"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

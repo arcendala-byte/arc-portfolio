@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: E-Commerce Platform Architecture — Arcel Ndala</title>
+    <meta name="description" content="In-depth architectural case study of a scalable full-stack e-commerce platform built with React, Node.js, Express, MongoDB, and Stripe API.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Reusable Navbar Mount Point -->
+    <div id="navbar-mount"></div>
+
+    <!-- Case Study Header -->
+    <section class="project-header" style="padding: 140px 0 60px; background: rgba(15,23,42,0.4);">
+        <div class="container">
+            <a href="projects.html" class="btn btn-outline btn-sm" style="margin-bottom: 20px;"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <span style="font-size: 11px; font-weight: 700; color: #3b82f6; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">Case Study 01</span>
+            <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 16px;">E-Commerce Enterprise Platform</h1>
+            <p class="project-subtitle" style="font-size: 1.1rem; color: var(--text-light); max-width: 800px; margin-bottom: 24px;">
+                Full-stack e-commerce architecture engineered for high concurrency, real-time inventory synchronization, sub-second checkout latency, and automated payment fulfillment.
+            </p>
+            <div class="project-meta" style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; color: var(--text-light);">
+                <span class="meta-item"><i class="fas fa-calendar" style="color: #3b82f6;"></i> Year: 2023-2024</span>
+                <span class="meta-item"><i class="fas fa-layer-group" style="color: #0ea5e9;"></i> Stack: MERN + Stripe + Docker</span>
+                <span class="meta-item"><i class="fas fa-bolt" style="color: #22c55e;"></i> Performance: 99.9% Uptime</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Content -->
+    <section class="project-details" style="padding: 60px 0;">
+        <div class="container" style="display: grid; grid-template-columns: 2.2fr 1fr; gap: 40px;">
+            <div>
+                <!-- Hero Image -->
+                <div class="glass-card" style="padding: 12px; margin-bottom: 40px;">
+                    <img src="images/commerce.jpg" alt="E-Commerce Interface" style="width: 100%; border-radius: 12px; object-fit: cover;">
+                </div>
+
+                <!-- Problem & Challenge -->
+                <div class="glass-card" style="margin-bottom: 30px;">
+                    <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 12px; color: #3b82f6;"><i class="fas fa-exclamation-triangle"></i> The Problem &amp; Business Context</h2>
+                    <p style="font-size: 14px; color: var(--text-light); line-height: 1.7; margin-bottom: 16px;">
+                        The client required an enterprise-grade online storefront capable of handling 50,000+ monthly active shoppers with real-time stock updates across multiple warehouses. Previous legacy platforms suffered from inventory race conditions during flash sales and slow checkout response times exceeding 4 seconds.
+                    </p>
+                </div>
+
+                <!-- Architecture & Technical Solution -->
+                <div class="glass-card" style="margin-bottom: 30px;">
+                    <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 12px; color: #0ea5e9;"><i class="fas fa-sitemap"></i> System Architecture &amp; Solution</h2>
+                    <p style="font-size: 14px; color: var(--text-light); line-height: 1.7; margin-bottom: 16px;">
+                        I architected a decoupled Node.js/Express RESTful API backed by MongoDB index tuning and Redis caching for hot product categories. The frontend was built with React state optimization and optimistic UI rendering for instantaneous cart operations.
+                    </p>
+                    <ul style="color: var(--text-light); font-size: 14px; line-height: 1.8; margin-left: 20px;">
+                        <li>Implemented Webhook listeners for automated Stripe payment settlement.</li>
+                        <li>Utilized Redis distributed locks to eliminate inventory double-booking.</li>
+                        <li>Configured AWS S3 image optimization pipeline for webp asset delivery.</li>
+                    </ul>
+                </div>
+
+                <!-- Key Results & Impact -->
+                <div class="glass-card" style="margin-bottom: 30px;">
+                    <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 12px; color: #22c55e;"><i class="fas fa-chart-line"></i> Results &amp; Key Metrics</h2>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; text-align: center;">
+                        <div style="background: rgba(255,255,255,0.04); padding: 16px; border-radius: 10px;">
+                            <h3 style="font-size: 1.6rem; color: #3b82f6;">850ms</h3>
+                            <p style="font-size: 11px; color: var(--text-light);">Average Page Load</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.04); padding: 16px; border-radius: 10px;">
+                            <h3 style="font-size: 1.6rem; color: #22c55e;">+35%</h3>
+                            <p style="font-size: 11px; color: var(--text-light);">Checkout Conversion</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.04); padding: 16px; border-radius: 10px;">
+                            <h3 style="font-size: 1.6rem; color: #0ea5e9;">99.95%</h3>
+                            <p style="font-size: 11px; color: var(--text-light);">API Availability</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div>
+                <div class="glass-card" style="margin-bottom: 24px;">
+                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;">Technologies Used</h3>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">Node.js</span>
+                        <span class="tech-badge">Express</span>
+                        <span class="tech-badge">MongoDB</span>
+                        <span class="tech-badge">Stripe API</span>
+                        <span class="tech-badge">Redis</span>
+                        <span class="tech-badge">Docker</span>
+                        <span class="tech-badge">AWS S3</span>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;">Project Links</h3>
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+                        <a href="https://github.com/arcel" target="_blank" rel="noopener" class="btn btn-primary" style="text-align: center;"><i class="fab fa-github"></i> View Repository</a>
+                        <a href="projects.html" class="btn btn-outline" style="text-align: center;"><i class="fas fa-external-link-alt"></i> Live Demo Preview</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reusable Footer Mount Point -->
+    <div id="footer-mount"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

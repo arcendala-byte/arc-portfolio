@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Engineering Projects &amp; Live Demos — Arcel Ndala</title>
+    <meta name="description" content="Explore production web and mobile applications engineered by Arcel Ndala, including Study Kenya Platform, AgriLink Mobile App, Job Hosting App, and Luxury Watch Showcase.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="loader"></div>
+            <p>Loading Projects Matrix...</p>
+        </div>
+    </div>
+
+    <!-- Reusable Navbar Mount Point -->
+    <div id="navbar-mount"></div>
+
+    <!-- Projects Header & Filter -->
+    <section id="projects" class="projects page-section" style="padding: 140px 0 80px;">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+                <span style="font-size: 12px; font-weight: 700; color: #3b82f6; text-transform: uppercase; letter-spacing: 1.5px;">Engineering Portfolio</span>
+                <h2 class="section-title" style="font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; margin-top: 8px;">Featured Live Projects</h2>
+                <p class="section-subtitle" style="color: var(--text-light);">Interactive showcase of production web applications, mobile platforms, and APIs.</p>
+            </div>
+
+            <!-- Multi-Category Filter Bar -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="Agents">AI Agents</button>
+                <button class="filter-btn" data-filter="React">React</button>
+                <button class="filter-btn" data-filter="Next.js">Next.js</button>
+                <button class="filter-btn" data-filter="Mobile">Mobile</button>
+                <button class="filter-btn" data-filter="Node">Node.js</button>
+                <button class="filter-btn" data-filter="Frontend">Frontend</button>
+                <button class="filter-btn" data-filter="Backend">Backend</button>
+            </div>
+
+            <div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
+                <!-- Project 1: Study Kenya Platform -->
+                <article class="glass-card project-card" data-category="Next.js React Node Frontend Backend" data-project="1">
+                    <div style="position: relative; height: 200px; overflow: hidden; border-radius: 12px; margin-bottom: 18px;">
+                        <img src="images/commerce.jpg" alt="Study Kenya Platform" style="width: 100%; height: 100%; object-fit: cover;">
+                        <span style="position: absolute; top: 12px; right: 12px; background: rgba(34,197,94,0.85); backdrop-filter: blur(4px); color: #fff; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700;">Live Web App</span>
+                    </div>
+                    <div class="project-content">
+                        <span style="font-size: 11px; font-weight: 700; color: #3b82f6; text-transform: uppercase;">EDUCATION • 2024</span>
+                        <h3 style="font-size: 1.3rem; margin: 6px 0 10px;">Study Kenya Platform</h3>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.6; margin-bottom: 16px;">
+                            Higher education &amp; university discovery portal empowering students with course analytics, requirements, and application tracking.
+                        </p>
+                        <div class="project-tech" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px;">
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                        </div>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://study-kenya-platform.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="flex: 1; text-align: center;"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="project-1.html" class="btn btn-outline btn-sm">Case Study</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: AgriLink Mobile App -->
+                <article class="glass-card project-card" data-category="Mobile React Backend Node" data-project="2">
+                    <div style="position: relative; height: 200px; overflow: hidden; border-radius: 12px; margin-bottom: 18px;">
+                        <img src="images/react.jpg" alt="AgriLink Mobile App" style="width: 100%; height: 100%; object-fit: cover;">
+                        <span style="position: absolute; top: 12px; right: 12px; background: rgba(59,130,246,0.85); backdrop-filter: blur(4px); color: #fff; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700;">Live Mobile App</span>
+                    </div>
+                    <div class="project-content">
+                        <span style="font-size: 11px; font-weight: 700; color: #22c55e; text-transform: uppercase;">AGRITECH • 2024</span>
+                        <h3 style="font-size: 1.3rem; margin: 6px 0 10px;">AgriLink Mobile App</h3>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.6; margin-bottom: 16px;">
+                            Agricultural mobile web marketplace connecting smallholder farmers directly with wholesale buyers and logistics providers.
+                        </p>
+                        <div class="project-tech" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px;">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Mobile Web</span>
+                            <span class="tech-badge">Firebase</span>
+                            <span class="tech-badge">WebSockets</span>
+                        </div>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://agrilink-116df.web.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="flex: 1; text-align: center;"><i class="fas fa-mobile-alt"></i> Live Mobile App</a>
+                            <a href="project-2.html" class="btn btn-outline btn-sm">Case Study</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Job Hosting Platform -->
+                <article class="glass-card project-card" data-category="React Node Frontend Backend" data-project="3">
+                    <div style="position: relative; height: 200px; overflow: hidden; border-radius: 12px; margin-bottom: 18px;">
+                        <img src="images/project.jpg" alt="Job Hosting App" style="width: 100%; height: 100%; object-fit: cover;">
+                        <span style="position: absolute; top: 12px; right: 12px; background: rgba(14,165,233,0.85); backdrop-filter: blur(4px); color: #fff; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700;">Live Web App</span>
+                    </div>
+                    <div class="project-content">
+                        <span style="font-size: 11px; font-weight: 700; color: #0ea5e9; text-transform: uppercase;">RECRUITMENT • 2023</span>
+                        <h3 style="font-size: 1.3rem; margin: 6px 0 10px;">Job Hosting Platform</h3>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.6; margin-bottom: 16px;">
+                            Modern recruitment portal enabling candidate resume submissions, real-time application tracking, and employer posting suites.
+                        </p>
+                        <div class="project-tech" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px;">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express</span>
+                            <span class="tech-badge">REST API</span>
+                        </div>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://job-hostin-app.netlify.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="flex: 1; text-align: center;"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="project-3.html" class="btn btn-outline btn-sm">Case Study</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Luxury Watch Web App -->
+                <article class="glass-card project-card" data-category="Next.js React Frontend" data-project="4">
+                    <div style="position: relative; height: 200px; overflow: hidden; border-radius: 12px; margin-bottom: 18px;">
+                        <img src="images/analystic.jpg" alt="Luxury Watch Web App" style="width: 100%; height: 100%; object-fit: cover;">
+                        <span style="position: absolute; top: 12px; right: 12px; background: rgba(234,179,8,0.85); backdrop-filter: blur(4px); color: #000; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700;">E-Commerce</span>
+                    </div>
+                    <div class="project-content">
+                        <span style="font-size: 11px; font-weight: 700; color: #eab308; text-transform: uppercase;">LUXURY RETAIL • 2024</span>
+                        <h3 style="font-size: 1.3rem; margin: 6px 0 10px;">Luxury Watch Showcase</h3>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.6; margin-bottom: 16px;">
+                            High-end timepiece showcase with interactive 3D product previews, smooth filters, and cart checkout workflow.
+                        </p>
+                        <div class="project-tech" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px;">
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Tailwind</span>
+                            <span class="tech-badge">Stripe</span>
+                        </div>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://luxury-watch-web.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="flex: 1; text-align: center;"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="project-4.html" class="btn btn-outline btn-sm">Case Study</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5: Autonomous Multi-Agent DevOps & Code Agent -->
+                <article class="glass-card project-card" data-category="Agents React Node Python Backend Frontend" data-project="5">
+                    <div style="position: relative; height: 200px; overflow: hidden; border-radius: 12px; margin-bottom: 18px;">
+                        <img src="images/coding.jpg" alt="Autonomous Code Assistant Agent" style="width: 100%; height: 100%; object-fit: cover;">
+                        <span style="position: absolute; top: 12px; right: 12px; background: rgba(168,85,247,0.85); backdrop-filter: blur(4px); color: #fff; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700;">AI Agent System</span>
+                    </div>
+                    <div class="project-content">
+                        <span style="font-size: 11px; font-weight: 700; color: #a855f7; text-transform: uppercase;">AI &amp; AUTOMATION • 2024</span>
+                        <h3 style="font-size: 1.3rem; margin: 6px 0 10px;">Autonomous DevOps &amp; Code Agent</h3>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.6; margin-bottom: 16px;">
+                            Autonomous multi-agent platform capable of repository refactoring, test suite generation, security vulnerability auditing, and pull request generation.
+                        </p>
+                        <div class="project-tech" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px;">
+                            <span class="tech-badge">AI Agents</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">LangChain</span>
+                            <span class="tech-badge">LLM Orchestration</span>
+                        </div>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/arcendala-byte" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="flex: 1; text-align: center;"><i class="fab fa-github"></i> View Repo</a>
+                            <a href="project-5.html" class="btn btn-outline btn-sm">Case Study</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6: Enterprise RAG Customer Support Agent -->
+                <article class="glass-card project-card" data-category="Agents Next.js React Node Backend" data-project="6">
+                    <div style="position: relative; height: 200px; overflow: hidden; border-radius: 12px; margin-bottom: 18px;">
+                        <img src="images/agent.jpg" alt="Enterprise Customer Support Agent" style="width: 100%; height: 100%; object-fit: cover;">
+                        <span style="position: absolute; top: 12px; right: 12px; background: rgba(236,72,153,0.85); backdrop-filter: blur(4px); color: #fff; padding: 4px 10px; border-radius: 9999px; font-size: 11px; font-weight: 700;">AI RAG Agent</span>
+                    </div>
+                    <div class="project-content">
+                        <span style="font-size: 11px; font-weight: 700; color: #ec4899; text-transform: uppercase;">ENTERPRISE AI • 2024</span>
+                        <h3 style="font-size: 1.3rem; margin: 6px 0 10px;">Enterprise RAG Support Agent</h3>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.6; margin-bottom: 16px;">
+                            Autonomous RAG agent platform handling multi-turn customer inquiries, knowledge-base indexing, direct database lookups, and ticket escalation.
+                        </p>
+                        <div class="project-tech" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px;">
+                            <span class="tech-badge">AI Agents</span>
+                            <span class="tech-badge">RAG Architecture</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">Vector DB</span>
+                            <span class="tech-badge">React</span>
+                        </div>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.com/arcendala-byte" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="flex: 1; text-align: center;"><i class="fab fa-github"></i> View Repo</a>
+                            <a href="project-6.html" class="btn btn-outline btn-sm">Case Study</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reusable Footer Mount Point -->
+    <div id="footer-mount"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Arcel Ndala - Senior Full-Stack Engineer & UI/UX Architect. Specializing in high-performance Web Applications, React, Node.js, and Cloud Infrastructure.">
+    <meta name="keywords"
+        content="Arcel Ndala, arcendala-byte, full-stack developer, React, Node.js, TypeScript, Next.js, Web Architecture, Senior Engineer, Kenya, Remote">
+    <meta name="author" content="Arcel Ndala">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Arcel Ndala - Senior Full-Stack Developer">
+    <meta property="og:description"
+        content="Building scalable, high-performance web applications that solve real-world problems with elegance and speed.">
+    <meta property="og:image" content="images/profile.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <title>Arcel Ndala — Senior Full-Stack Engineer & UI Architect</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="loader"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Reusable Navbar Mount Point -->
+    <div id="navbar-mount"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="position: relative; overflow: hidden; padding: 140px 0 80px;">
+        <canvas id="heroCanvas"
+            style="position: absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; opacity:0.6; z-index:1;"></canvas>
+
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="hero-content"
+                style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center;">
+                <div class="hero-text">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;">
+                        <span class="availability-badge">
+                            <span class="pulse-dot"></span> Available for New Opportunities
+                        </span>
+                        <span style="font-size: 12px; color: var(--text-light); font-weight: 600;">• 5+ Years Exp</span>
+                    </div>
+
+                    <h1 class="hero-title"
+                        style="font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.15; margin-bottom: 24px;">
+                        Architecting <br>
+                        <span class="gradient-text"
+                            style="background: linear-gradient(135deg, #3b82f6, #0ea5e9); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                            <span id="typingText">Full-Stack Web Applications</span><span class="cursor-blink"></span>
+                        </span>
+                    </h1>
+
+                    <p class="hero-subtitle" data-i18n="hero_subtitle"
+                        style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 32px; max-width: 600px; line-height: 1.6;">
+                        Senior full-stack developer with expertise in React, Next.js, Node.js, and Cloud Microservices.
+                        Specializing in solving complex engineering challenges with intuitive design and clean code.
+                    </p>
+
+                    <div class="hero-cta" style="display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 30px;">
+                        <a href="projects.html" class="btn btn-primary" data-i18n="hero_btn_work">
+                            <i class="fas fa-briefcase"></i> View My Work
+                        </a>
+                        <a href="#" class="btn btn-secondary open-meeting-modal">
+                            <i class="fas fa-calendar-check"></i> Schedule Meeting
+                        </a>
+                        <a href="resume.pdf" download class="btn btn-outline" data-i18n="hero_btn_resume">
+                            <i class="fas fa-file-download"></i> CV / Resume
+                        </a>
+                    </div>
+
+                    <div class="social-links" style="display: flex; gap: 14px;">
+                        <a href="https://github.com/arcendala-byte" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/arcel" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com/arc_ndala" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/254780003817" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:arcendala@gmail.com" class="social-icon" aria-label="Email"><i
+                                class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" style="position: relative;">
+                    <div class="glass-card" style="padding: 20px; box-shadow: var(--shadow-2xl);">
+                        <div class="code-header" style="display: flex; gap: 8px; margin-bottom: 16px;">
+                            <span
+                                style="width: 12px; height: 12px; border-radius: 50%; background: #ff5f56; display: inline-block;"></span>
+                            <span
+                                style="width: 12px; height: 12px; border-radius: 50%; background: #ffbd2e; display: inline-block;"></span>
+                            <span
+                                style="width: 12px; height: 12px; border-radius: 50%; background: #27c93f; display: inline-block;"></span>
+
+                        </div>
+                        <pre
+                            style="font-family: monospace; font-size: 12px; line-height: 1.6; color: var(--text-dark); overflow-x: auto;">
+<code><span style="color: #c678dd;">const</span> <span style="color: #61afef;">engineer</span> = {
+  <span style="color: #e06c75;">name</span>: <span style="color: #98c379;">"Arcel Ndala"</span>,
+  <span style="color: #e06c75;">github</span>: <span style="color: #98c379;">"arcendala-byte"</span>,
+  <span style="color: #e06c75;">role</span>: <span style="color: #98c379;">"Senior Full-Stack Architect"</span>,
+  <span style="color: #e06c75;">stack</span>: [<span style="color: #98c379;">"React"</span>, <span style="color: #98c379;">"Next.js"</span>, <span style="color: #98c379;">"Node"</span>, <span style="color: #98c379;">"AWS"</span>],
+  <span style="color: #e06c75;">liveApps</span>: [
+    <span style="color: #98c379;">"study-kenya-platform.vercel.app"</span>,
+    <span style="color: #98c379;">"agrilink-116df.web.app"</span>
+  ]
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Tech Marquee -->
+    <div class="tech-marquee-wrapper">
+        <div class="tech-marquee">
+            <div class="tech-item"><i class="fab fa-react" style="color: #61dafb;"></i> React.js</div>
+            <div class="tech-item"><i class="fab fa-node-js" style="color: #68a063;"></i> Node.js</div>
+            <div class="tech-item"><i class="fab fa-aws" style="color: #ff9900;"></i> AWS Cloud</div>
+            <div class="tech-item"><i class="fab fa-python" style="color: #3776ab;"></i> Python</div>
+            <div class="tech-item"><i class="fab fa-docker" style="color: #2496ed;"></i> Docker</div>
+            <div class="tech-item"><i class="fab fa-github"></i> GitHub CI/CD</div>
+            <div class="tech-item"><i class="fab fa-js-square" style="color: #f7df1e;"></i> TypeScript</div>
+            <div class="tech-item"><i class="fab fa-figma" style="color: #f24e1e;"></i> Figma UI/UX</div>
+
+            <!-- Duplicate set for seamless continuous marquee loop -->
+            <div class="tech-item"><i class="fab fa-react" style="color: #61dafb;"></i> React.js</div>
+            <div class="tech-item"><i class="fab fa-node-js" style="color: #68a063;"></i> Node.js</div>
+            <div class="tech-item"><i class="fab fa-aws" style="color: #ff9900;"></i> AWS Cloud</div>
+            <div class="tech-item"><i class="fab fa-python" style="color: #3776ab;"></i> Python</div>
+            <div class="tech-item"><i class="fab fa-docker" style="color: #2496ed;"></i> Docker</div>
+            <div class="tech-item"><i class="fab fa-github"></i> GitHub CI/CD</div>
+            <div class="tech-item"><i class="fab fa-js-square" style="color: #f7df1e;"></i> TypeScript</div>
+            <div class="tech-item"><i class="fab fa-figma" style="color: #f24e1e;"></i> Figma UI/UX</div>
+        </div>
+    </div>
+
+    <!-- Quick Stats Section -->
+    <section class="quick-stats page-section" style="padding: 60px 0;">
+        <div class="container">
+            <div class="stats-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <div class="glass-card stat-card" style="text-align: center; padding: 20px 14px;">
+                    <div class="stat-icon" style="font-size: 24px; color: #3b82f6; margin-bottom: 8px;"><i
+                            class="fas fa-code"></i></div>
+                    <h3 class="counter-val" data-target="5" data-suffix="+"
+                        style="font-size: 2rem; font-weight: 800; color: var(--text-dark);">0+</h3>
+                    <p data-i18n="stats_years" style="color: var(--text-light); font-size: 12px; font-weight: 600;">
+                        Years Development</p>
+                </div>
+                <div class="glass-card stat-card" style="text-align: center; padding: 20px 14px;">
+                    <div class="stat-icon" style="font-size: 24px; color: #0ea5e9; margin-bottom: 8px;"><i
+                            class="fas fa-briefcase"></i></div>
+                    <h3 class="counter-val" data-target="25" data-suffix="+"
+                        style="font-size: 2rem; font-weight: 800; color: var(--text-dark);">0+</h3>
+                    <p data-i18n="stats_projects" style="color: var(--text-light); font-size: 12px; font-weight: 600;">
+                        Projects Delivered</p>
+                </div>
+                <div class="glass-card stat-card" style="text-align: center; padding: 20px 14px;">
+                    <div class="stat-icon" style="font-size: 24px; color: #22c55e; margin-bottom: 8px;"><i
+                            class="fas fa-users"></i></div>
+                    <h3 class="counter-val" data-target="20" data-suffix="+"
+                        style="font-size: 2rem; font-weight: 800; color: var(--text-dark);">0+</h3>
+                    <p data-i18n="stats_clients" style="color: var(--text-light); font-size: 12px; font-weight: 600;">
+                        Satisfied Clients</p>
+                </div>
+                <div class="glass-card stat-card" style="text-align: center; padding: 20px 14px;">
+                    <div class="stat-icon" style="font-size: 24px; color: #eab308; margin-bottom: 8px;"><i
+                            class="fas fa-star"></i></div>
+                    <h3 class="counter-val" data-target="99" data-suffix="%"
+                        style="font-size: 2rem; font-weight: 800; color: var(--text-dark);">0%</h3>
+                    <p data-i18n="stats_success" style="color: var(--text-light); font-size: 12px; font-weight: 600;">
+                        Project Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Works -->
+    <section class="home-projects page-section" style="padding: 60px 0;">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+                <h2 class="section-title" data-i18n="home_projects_title"
+                    style="font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 800;">Featured Live Projects</h2>
+                <p class="section-subtitle" style="color: var(--text-light);">Production applications with live web
+                    &amp; mobile URLs.</p>
+            </div>
+
+            <div class="projects-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+                <!-- Study Kenya Platform -->
+                <article class="glass-card project-card">
+                    <div style="height: 180px; overflow: hidden; border-radius: 12px; margin-bottom: 16px;">
+                        <img src="images/commerce.jpg" alt="Study Kenya Platform"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <span style="font-size: 11px; font-weight: 700; color: #3b82f6; text-transform: uppercase;">Next.js
+                        • Education Platform</span>
+                    <h3 style="font-size: 1.2rem; margin: 8px 0;">Study Kenya Platform</h3>
+                    <p style="font-size: 13px; color: var(--text-light); margin-bottom: 16px;">Higher education &amp;
+                        university discovery portal empowering students with course analytics.</p>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <a href="project-1.html" class="btn btn-outline btn-sm">Case Study</a>
+                        <a href="https://study-kenya-platform.vercel.app/" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Web</a>
+                    </div>
+                </article>
+
+                <!-- AgriLink Mobile App -->
+                <article class="glass-card project-card">
+                    <div style="height: 180px; overflow: hidden; border-radius: 12px; margin-bottom: 16px;">
+                        <img src="images/react.jpg" alt="AgriLink Mobile App"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <span style="font-size: 11px; font-weight: 700; color: #22c55e; text-transform: uppercase;">Mobile
+                        App • AgriTech</span>
+                    <h3 style="font-size: 1.2rem; margin: 8px 0;">AgriLink Mobile App</h3>
+                    <p style="font-size: 13px; color: var(--text-light); margin-bottom: 16px;">Smart agricultural
+                        marketplace connecting farmers directly to buyers with real-time pricing.</p>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <a href="project-2.html" class="btn btn-outline btn-sm">Case Study</a>
+                        <a href="https://agrilink-116df.web.app/" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm"><i class="fas fa-mobile-alt"></i> Live App</a>
+                    </div>
+                </article>
+
+                <!-- Job Hosting App -->
+                <article class="glass-card project-card">
+                    <div style="height: 180px; overflow: hidden; border-radius: 12px; margin-bottom: 16px;">
+                        <img src="images/project.jpg" alt="Job Hosting Portal"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <span style="font-size: 11px; font-weight: 700; color: #0ea5e9; text-transform: uppercase;">React •
+                        Job Recruitment</span>
+                    <h3 style="font-size: 1.2rem; margin: 8px 0;">Job Hosting Platform</h3>
+                    <p style="font-size: 13px; color: var(--text-light); margin-bottom: 16px;">Recruitment engine with
+                        instant candidate applications, resume tracking, and employer portals.</p>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <a href="project-3.html" class="btn btn-outline btn-sm">Case Study</a>
+                        <a href="https://job-hostin-app.netlify.app/" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Web</a>
+                    </div>
+                </article>
+
+                <!-- Luxury Watch Web App -->
+                <article class="glass-card project-card">
+                    <div style="height: 180px; overflow: hidden; border-radius: 12px; margin-bottom: 16px;">
+                        <img src="images/analystic.jpg" alt="Luxury Watch Web App"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <span style="font-size: 11px; font-weight: 700; color: #eab308; text-transform: uppercase;">Next.js
+                        • E-Commerce</span>
+                    <h3 style="font-size: 1.2rem; margin: 8px 0;">Luxury Watch Showcase</h3>
+                    <p style="font-size: 13px; color: var(--text-light); margin-bottom: 16px;">High-end timepiece
+                        showcase with interactive 3D product previews and seamless checkout.</p>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <a href="project-4.html" class="btn btn-outline btn-sm">Case Study</a>
+                        <a href="https://luxury-watch-web.vercel.app/" target="_blank" rel="noopener"
+                            class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Web</a>
+                    </div>
+                </article>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="projects.html" class="btn btn-outline" data-i18n="home_projects_btn">View Full Portfolio
+                    Matrix</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Meeting Modal -->
+    <div class="modal-overlay" id="meetingModal">
+        <div class="modal-content">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 8px;">Schedule a Discovery Call</h3>
+            <p style="color: var(--text-light); font-size: 13px; margin-bottom: 20px;">Discuss your web, mobile, or
+                cloud project direct with Arcel Ndala.</p>
+            <div
+                style="background: rgba(15,23,42,0.5); padding: 18px; border-radius: 12px; border: 1px solid var(--border-color); text-align: center;">
+                <i class="fas fa-calendar-alt" style="font-size: 32px; color: #3b82f6; margin-bottom: 10px;"></i>
+                <h4 style="font-weight: 700; margin-bottom: 6px;">Direct Consultation</h4>
+                <p style="font-size: 12px; color: var(--text-light); margin-bottom: 14px;">Available Monday – Friday
+                    (EAT)</p>
+                <a href="contact.html" class="btn btn-primary">Go to Contact Booking</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reusable Footer Mount Point -->
+    <div id="footer-mount"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
